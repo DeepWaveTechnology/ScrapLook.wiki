@@ -4,7 +4,7 @@
 
 Tous les commits doivent être **signés** de manière à apparaître comme **"Verified"** sur GitHub.
 
-👉 Suivez la procédure décrite dans la section [📖 *How to sign commits*](#) pour configurer la signature de vos commits avec GPG ou SSH.
+👉 Suivez la procédure décrite dans la section [📖 *How to sign commits*](https://github.com/DeepWaveTechnology/ScrapLook/wiki/How-to-sign-commits) pour configurer la signature de vos commits avec GPG ou SSH.
 
 > 🚫 Les *pull requests* contenant des commits non signés seront **refusées automatiquement**.
 
